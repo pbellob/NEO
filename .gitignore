@@ -1,0 +1,10 @@
+# Solo se suben Neo_datos, Neo_potencia y neo_principal
+placa_ideal/
+
+# KiCad: historial local, bloqueos, respaldos y ajustes locales
+.history/
+*.lck
+*.bak
+*-backups/
+*.kicad_prl
+fp-info-cache
