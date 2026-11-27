@@ -2935,53 +2935,53 @@
 		(uuid "c015f242-6f2c-43b0-94b8-22833e833295")
 	)
 	(junction
-		(at 129.54 20.32)
+		(at 133.35 20.32)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "e18e74c6-85e8-4f23-a337-a37a7f918f13")
-	)
-	(no_connect
-		(at 76.2 40.64)
-		(uuid "0b01a3aa-cd35-47d5-9a0f-fe6fccec6d8b")
 	)
 	(no_connect
 		(at 157.48 95.25)
 		(uuid "0e027b71-ee56-4647-828b-a78aaa5c8f0b")
 	)
 	(no_connect
-		(at 121.92 40.64)
+		(at 125.73 40.64)
 		(uuid "17fd94b1-0816-4e92-b518-0a0bdc0e20cc")
 	)
 	(no_connect
-		(at 76.2 33.02)
+		(at 80.01 33.02)
 		(uuid "2b48c294-20b5-4c72-bc1c-51695bfef2b0")
 	)
 	(no_connect
-		(at 121.92 71.12)
+		(at 125.73 71.12)
 		(uuid "2c45e71a-09f2-4cdd-b0f6-0d58e3062c25")
 	)
 	(no_connect
-		(at 121.92 33.02)
+		(at 125.73 33.02)
 		(uuid "2d269445-e025-486c-8894-c57af9ee003d")
 	)
 	(no_connect
-		(at 121.92 50.8)
+		(at 125.73 50.8)
 		(uuid "2e3a2869-4e56-46ed-805d-21987b6d2538")
 	)
 	(no_connect
-		(at 121.92 76.2)
+		(at 45.72 30.48)
+		(uuid "32859863-66a2-4a25-a4b0-a0e8ab059eef")
+	)
+	(no_connect
+		(at 125.73 76.2)
 		(uuid "4d964747-e8e0-4c77-aba4-28722336b262")
 	)
 	(no_connect
-		(at 121.92 68.58)
+		(at 125.73 68.58)
 		(uuid "51ae654d-ac80-452d-a5f9-551c375c7239")
 	)
 	(no_connect
-		(at 121.92 38.1)
+		(at 125.73 38.1)
 		(uuid "570e3106-4b31-413c-a696-4767edc9dd91")
 	)
 	(no_connect
-		(at 76.2 27.94)
+		(at 80.01 27.94)
 		(uuid "5d48b91e-5e61-473b-8afb-8c12a39e3fdb")
 	)
 	(no_connect
@@ -2989,32 +2989,24 @@
 		(uuid "7b64e315-ea17-463f-aa94-9a22e1bdf004")
 	)
 	(no_connect
-		(at 121.92 43.18)
+		(at 125.73 43.18)
 		(uuid "9f7976f0-4c1d-429a-b42a-8b796df98c30")
 	)
 	(no_connect
-		(at 121.92 35.56)
+		(at 125.73 35.56)
 		(uuid "bee775dc-7f0d-4ef5-b2d4-d5ed29691864")
 	)
 	(no_connect
-		(at 121.92 78.74)
+		(at 125.73 78.74)
 		(uuid "e0bef6b8-617e-4fc9-9dd5-b17d94fb4955")
 	)
 	(no_connect
-		(at 45.72 30.48)
-		(uuid "efe28e57-e357-4143-b4a2-04f877f6dcfe")
-	)
-	(no_connect
-		(at 121.92 45.72)
+		(at 125.73 45.72)
 		(uuid "f175452c-ddcc-4fb8-b723-cedbbc7da353")
-	)
-	(no_connect
-		(at 157.48 77.47)
-		(uuid "f28aa487-f238-4555-9d8c-18a971a9c3a5")
 	)
 	(wire
 		(pts
-			(xy 129.54 20.32) (xy 130.81 20.32)
+			(xy 133.35 20.32) (xy 134.62 20.32)
 		)
 		(stroke
 			(width 0)
@@ -3024,7 +3016,7 @@
 	)
 	(wire
 		(pts
-			(xy 128.27 20.32) (xy 128.27 25.4)
+			(xy 132.08 20.32) (xy 132.08 25.4)
 		)
 		(stroke
 			(width 0)
@@ -3034,7 +3026,7 @@
 	)
 	(wire
 		(pts
-			(xy 133.35 27.94) (xy 129.54 27.94)
+			(xy 137.16 27.94) (xy 133.35 27.94)
 		)
 		(stroke
 			(width 0)
@@ -3054,7 +3046,7 @@
 	)
 	(wire
 		(pts
-			(xy 128.27 20.32) (xy 129.54 20.32)
+			(xy 132.08 20.32) (xy 133.35 20.32)
 		)
 		(stroke
 			(width 0)
@@ -3064,7 +3056,7 @@
 	)
 	(wire
 		(pts
-			(xy 121.92 25.4) (xy 128.27 25.4)
+			(xy 125.73 25.4) (xy 132.08 25.4)
 		)
 		(stroke
 			(width 0)
@@ -3081,6 +3073,16 @@
 			(type default)
 		)
 		(uuid "e3d32c91-ae59-4343-aeb5-28cb6a4c2482")
+	)
+	(label "SCL"
+		(at 80.01 43.18 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "02427e33-6864-407e-8427-a40b89defbfd")
 	)
 	(label "LCD_RD"
 		(at 55.88 55.88 0)
@@ -3112,7 +3114,7 @@
 		)
 		(uuid "09231d76-9278-44d1-bb62-8eb6f71e97de")
 	)
-	(label "3V3"
+	(label "GND"
 		(at 149.86 27.94 180)
 		(effects
 			(font
@@ -3122,7 +3124,7 @@
 		)
 		(uuid "0d13ee28-369f-4fd5-8fbc-48e80f637447")
 	)
-	(label "PWM_RES"
+	(label "PWM_VEN"
 		(at 207.01 29.21 0)
 		(effects
 			(font
@@ -3142,8 +3144,8 @@
 		)
 		(uuid "0f135c94-9c19-4e24-8419-21a2de80546b")
 	)
-	(label "LCD_D3"
-		(at 76.2 68.58 180)
+	(label "LCD_D2"
+		(at 80.01 68.58 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3152,17 +3154,7 @@
 		)
 		(uuid "1244200c-36a5-4a29-b619-61ae53b47e9b")
 	)
-	(label "LCD_D2"
-		(at 76.2 66.04 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "134bfcae-8f1d-45d2-b81c-bb54b4080692")
-	)
-	(label "GND"
+	(label "PWM_RES"
 		(at 207.01 41.91 0)
 		(effects
 			(font
@@ -3182,6 +3174,16 @@
 		)
 		(uuid "13fbcd97-6dce-4245-af64-ac0537e51a66")
 	)
+	(label "LCD_RD"
+		(at 80.01 53.34 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "141bdc09-68c2-4806-8fc5-6a6126e729d1")
+	)
 	(label "LCD_D1"
 		(at 30.48 63.5 180)
 		(effects
@@ -3191,26 +3193,6 @@
 			(justify right bottom)
 		)
 		(uuid "148fd5cb-2e66-4d4d-9eed-594c77990ca9")
-	)
-	(label "LCD_D6"
-		(at 76.2 76.2 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "26839346-101f-42ab-b27f-c51062374ad1")
-	)
-	(label "LCD_RS"
-		(at 76.2 48.26 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "2a4295e8-b310-4981-a214-5762e34cccd0")
 	)
 	(label "LCD_D7"
 		(at 30.48 58.42 180)
@@ -3222,6 +3204,46 @@
 		)
 		(uuid "2a9f55e8-0b0f-4b56-b112-188f14eab465")
 	)
+	(label "LCD_WR"
+		(at 80.01 76.2 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "2b241064-685e-409a-9a89-9d3d171fcbde")
+	)
+	(label "PWM_RES"
+		(at 80.01 63.5 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "2bfe4338-d257-49fc-8d2f-aeb94257e0fd")
+	)
+	(label "DS18"
+		(at 125.73 48.26 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "2eb95c7b-5c57-4fea-834c-dab94485d034")
+	)
+	(label "LCD_D0"
+		(at 125.73 60.96 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "302e8252-bb66-4904-928f-af243dc5a9e5")
+	)
 	(label "LCD_CS"
 		(at 55.88 63.5 0)
 		(effects
@@ -3232,7 +3254,7 @@
 		)
 		(uuid "326fdcf7-16ab-4df2-873f-f471ddc4bdc8")
 	)
-	(label "SCL1"
+	(label "SDA1"
 		(at 157.48 87.63 0)
 		(effects
 			(font
@@ -3242,7 +3264,7 @@
 		)
 		(uuid "33195ff6-e7c2-4acc-868c-6951b1e7048a")
 	)
-	(label "3V3"
+	(label "DS18"
 		(at 149.86 54.61 180)
 		(effects
 			(font
@@ -3252,17 +3274,7 @@
 		)
 		(uuid "3a9197ed-4de7-4e9f-b43f-75451a1714ec")
 	)
-	(label "LCD_RST"
-		(at 76.2 81.28 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "402030e2-e930-4553-9912-027a984b4e7b")
-	)
-	(label "DS18"
+	(label "GND"
 		(at 151.13 63.5 180)
 		(effects
 			(font
@@ -3282,17 +3294,17 @@
 		)
 		(uuid "458c7705-90cc-46ef-b63e-705c387262f3")
 	)
-	(label "SDA"
-		(at 76.2 53.34 180)
+	(label "SDA1"
+		(at 80.01 35.56 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify right bottom)
 		)
-		(uuid "45a2f79c-aa0b-4478-beb4-65a45d2e0ed2")
+		(uuid "46d12d9c-ea18-41f0-9789-fe965528bdc9")
 	)
-	(label "GND"
+	(label "+5V"
 		(at 207.01 26.67 0)
 		(effects
 			(font
@@ -3302,17 +3314,7 @@
 		)
 		(uuid "48544949-fec8-45b8-a6a9-6a40664baf26")
 	)
-	(label "LCD_D1"
-		(at 76.2 63.5 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "4915b385-40d4-4f53-ab1f-bc5da4518f64")
-	)
-	(label "SCL"
+	(label "GND"
 		(at 149.86 33.02 180)
 		(effects
 			(font
@@ -3332,28 +3334,8 @@
 		)
 		(uuid "4ecfcbc9-a8dd-41b7-8ade-e5e330bd9090")
 	)
-	(label "LCD_D0"
-		(at 76.2 60.96 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "5604d0ac-d7ca-4692-946c-8fea2af82b89")
-	)
-	(label "LCD_WR"
-		(at 76.2 45.72 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "5eb7ddb0-3a45-4cdf-a0e5-a39642f533d8")
-	)
 	(label "+5V"
-		(at 121.92 22.86 0)
+		(at 125.73 22.86 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3372,17 +3354,17 @@
 		)
 		(uuid "64d4bfbc-2e08-4f40-8f4f-946232e926e5")
 	)
-	(label "SCL"
-		(at 76.2 55.88 180)
+	(label "SDA"
+		(at 80.01 48.26 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify right bottom)
 		)
-		(uuid "6f61766e-45aa-494c-b72e-6df0dd4cd1a8")
+		(uuid "6ddd5736-ebad-44fe-8eff-659464743a2c")
 	)
-	(label "GND"
+	(label "3V3"
 		(at 151.13 60.96 180)
 		(effects
 			(font
@@ -3402,7 +3384,7 @@
 		)
 		(uuid "75f920a7-501f-49eb-ab23-486f3f0dd2d0")
 	)
-	(label "GND"
+	(label "SCL"
 		(at 149.86 35.56 180)
 		(effects
 			(font
@@ -3412,7 +3394,7 @@
 		)
 		(uuid "767a577a-3bd4-495f-867b-d376bc3764e3")
 	)
-	(label "Buzzer"
+	(label "GND"
 		(at 207.01 36.83 0)
 		(effects
 			(font
@@ -3422,7 +3404,7 @@
 		)
 		(uuid "799ddd31-bd70-48d6-8d2d-fd8b9005bb1f")
 	)
-	(label "+5V"
+	(label "Buzzer"
 		(at 207.01 24.13 0)
 		(effects
 			(font
@@ -3432,8 +3414,8 @@
 		)
 		(uuid "7f4a9220-1264-4d8e-8854-95e23add05e1")
 	)
-	(label "LCD_D7"
-		(at 76.2 78.74 180)
+	(label "HUM"
+		(at 80.01 78.74 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3472,17 +3454,7 @@
 		)
 		(uuid "8d5fde45-e5a1-4e4b-9286-be8fa12f5f77")
 	)
-	(label "HUM"
-		(at 121.92 48.26 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "903bff14-e9a8-4229-beef-4e089274640c")
-	)
-	(label "SDA1"
+	(label "GND"
 		(at 157.48 85.09 0)
 		(effects
 			(font
@@ -3492,7 +3464,7 @@
 		)
 		(uuid "94015996-d2e6-45c3-81ff-7203b16067ca")
 	)
-	(label "GND"
+	(label "3V3"
 		(at 149.86 49.53 180)
 		(effects
 			(font
@@ -3513,7 +3485,7 @@
 		(uuid "9a481f83-d13a-48c6-b0d3-7547417cf00a")
 	)
 	(label "GND"
-		(at 121.92 83.82 0)
+		(at 125.73 83.82 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3522,7 +3494,7 @@
 		)
 		(uuid "9bf1fb5f-17bc-4b52-9bef-e04113a4a4e2")
 	)
-	(label "3V3"
+	(label "SCL1"
 		(at 157.48 80.01 0)
 		(effects
 			(font
@@ -3532,7 +3504,17 @@
 		)
 		(uuid "9c95f6d1-c27b-45a7-b5bf-6b857af67221")
 	)
-	(label "DS18"
+	(label "LCD_CS"
+		(at 80.01 40.64 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "a0fddab9-8052-42bd-80b5-60c80df128dd")
+	)
+	(label "GND"
 		(at 149.86 52.07 180)
 		(effects
 			(font
@@ -3552,7 +3534,7 @@
 		)
 		(uuid "a4137bb4-a24f-42b5-a443-ff1ef78a0322")
 	)
-	(label "SCL"
+	(label "SDA"
 		(at 149.86 22.86 180)
 		(effects
 			(font
@@ -3573,7 +3555,7 @@
 		(uuid "a59f083f-ca4b-42be-810d-c1c5d8bdd445")
 	)
 	(label "DS18"
-		(at 133.35 27.94 0)
+		(at 137.16 27.94 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3582,7 +3564,7 @@
 		)
 		(uuid "a954bbc0-ff44-4d83-ad15-a03c74b15fab")
 	)
-	(label "PWM_VEN"
+	(label "GND"
 		(at 207.01 31.75 0)
 		(effects
 			(font
@@ -3592,7 +3574,7 @@
 		)
 		(uuid "ab35d077-5410-47bd-a371-d140ecd002e7")
 	)
-	(label "GND"
+	(label "3V3"
 		(at 149.86 25.4 180)
 		(effects
 			(font
@@ -3612,27 +3594,17 @@
 		)
 		(uuid "ad77329b-affe-4651-ba8a-6bf0789c13b7")
 	)
-	(label "DS18"
-		(at 76.2 58.42 180)
+	(label "LCD_D1"
+		(at 80.01 38.1 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify right bottom)
 		)
-		(uuid "b2ee3d1a-0b7c-4961-b8a8-0a21722b04f0")
+		(uuid "b12db95b-a8e6-4843-b21f-ac95d75a893e")
 	)
-	(label "PWM_RES"
-		(at 121.92 60.96 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "b7640499-0ced-4a06-911f-341ee6a59a64")
-	)
-	(label "3V3"
+	(label "DS18"
 		(at 151.13 66.04 180)
 		(effects
 			(font
@@ -3642,28 +3614,18 @@
 		)
 		(uuid "b79d7532-a7fe-44cf-90e0-8c99cb614cf4")
 	)
-	(label "GND"
-		(at 157.48 90.17 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "b89ad893-624e-410a-8571-bd50b163126c")
-	)
-	(label "LCD_RD"
-		(at 76.2 43.18 180)
+	(label "SCL1"
+		(at 80.01 45.72 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify right bottom)
 		)
-		(uuid "c011ca42-a1db-47e8-83f3-e641fd4f7722")
+		(uuid "bac68894-44a4-483a-a0da-0285f51b190d")
 	)
-	(label "LCD_D5"
-		(at 76.2 73.66 180)
+	(label "PWM_VEN"
+		(at 80.01 73.66 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3671,6 +3633,16 @@
 			(justify right bottom)
 		)
 		(uuid "cbe5fda5-f65f-4781-98ca-b693f24b0559")
+	)
+	(label "LCD_RST"
+		(at 80.01 66.04 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "cc4c5bd6-ed75-4884-9fb3-42845c49c5c1")
 	)
 	(label "LCD_D0"
 		(at 30.48 60.96 180)
@@ -3682,16 +3654,6 @@
 		)
 		(uuid "cf342e07-2808-43bf-bdca-50e9b779b9fe")
 	)
-	(label "VBAT_SENSOR"
-		(at 76.2 35.56 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "cf4443da-4e55-4253-aa68-99d2c426f420")
-	)
 	(label "HUM"
 		(at 207.01 34.29 0)
 		(effects
@@ -3702,18 +3664,8 @@
 		)
 		(uuid "dce3b004-3283-41db-8caf-fa447eb96ad9")
 	)
-	(label "SDA1"
-		(at 121.92 55.88 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "dffb179b-6c17-46e6-b57c-9b5878bf69c4")
-	)
 	(label "3V3"
-		(at 130.81 20.32 0)
+		(at 134.62 20.32 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3722,8 +3674,8 @@
 		)
 		(uuid "e0cd3d3d-9509-47b4-89ec-d82fd8fa06f5")
 	)
-	(label "LCD_D4"
-		(at 76.2 71.12 180)
+	(label "LCD_D5"
+		(at 80.01 71.12 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3732,25 +3684,25 @@
 		)
 		(uuid "e3f279e9-5ad0-4149-a537-4622536b5d22")
 	)
-	(label "LCD_CS"
-		(at 76.2 50.8 180)
+	(label "VBAT_SENSOR"
+		(at 80.01 55.88 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify right bottom)
 		)
-		(uuid "e5720e97-478f-436a-bb6e-64473bc0db63")
+		(uuid "e531f419-eb53-4035-af9d-7940c2f5dfa9")
 	)
-	(label "Buzzer"
-		(at 76.2 38.1 180)
+	(label "LCD_RS"
+		(at 80.01 58.42 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify right bottom)
 		)
-		(uuid "eb983cbf-47a2-4eb0-ba00-3e0a1f74e4a6")
+		(uuid "e8c051e6-b101-4e77-824b-baa6642ed777")
 	)
 	(label "3V3"
 		(at 157.48 92.71 0)
@@ -3762,18 +3714,8 @@
 		)
 		(uuid "f4b8523f-1024-4df4-b2f4-47ad6e757001")
 	)
-	(label "SCL1"
-		(at 121.92 58.42 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "fa380b6a-57cd-4242-9b2a-79cdd6469acd")
-	)
-	(label "PWM_VEN"
-		(at 121.92 63.5 0)
+	(label "LCD_D6"
+		(at 125.73 63.5 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3782,7 +3724,7 @@
 		)
 		(uuid "fc2ed446-4674-429c-a07a-c444b3935a01")
 	)
-	(label "SDA"
+	(label "SCL"
 		(at 149.86 20.32 180)
 		(effects
 			(font
@@ -3794,7 +3736,7 @@
 	)
 	(symbol
 		(lib_id "ESP32-S3:ESP32-S3-DEVKITC-1-N16R8V")
-		(at 99.06 53.34 0)
+		(at 102.87 53.34 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3805,7 +3747,7 @@
 		(fields_autoplaced yes)
 		(uuid "0be510ac-123b-461d-b3cb-d7523689d5c6")
 		(property "Reference" "U1"
-			(at 99.06 15.24 0)
+			(at 102.87 15.24 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3815,7 +3757,7 @@
 			)
 		)
 		(property "Value" "ESP32-S3-DEVKITC-1-N16R8V"
-			(at 99.06 17.78 0)
+			(at 102.87 17.78 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3825,7 +3767,7 @@
 			)
 		)
 		(property "Footprint" "ESP32-S3:XCVR_ESP32-S3-DEVKITC-1-N16R8V"
-			(at 99.06 53.34 0)
+			(at 102.87 53.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3837,7 +3779,7 @@
 			)
 		)
 		(property "Datasheet" "https://s3.amazonaws.com/snapeda/datasheet/ESP32-S3-DEVKITC-1-N16R8V_Espressif_Systems.pdf"
-			(at 99.06 53.34 0)
+			(at 102.87 53.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3849,7 +3791,7 @@
 			)
 		)
 		(property "Description" "Development Boards & Kits - Wireless Gen-Purpose Dev Board, embeds ESP32-S3-WROOM-2-N16R8V, 16 MB Octal Flash, 8 MB Octal PSRAM, with Pin Header"
-			(at 99.06 53.34 0)
+			(at 102.87 53.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3861,7 +3803,7 @@
 			)
 		)
 		(property "DATASHEET_URL" "https://s3.amazonaws.com/snapeda/datasheet/ESP32-S3-DEVKITC-1-N16R8V_Espressif_Systems.pdf"
-			(at 99.06 53.34 0)
+			(at 102.87 53.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3873,7 +3815,7 @@
 			)
 		)
 		(property "MANUFACTURER" "Espressif Systems"
-			(at 99.06 53.34 0)
+			(at 102.87 53.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3885,7 +3827,7 @@
 			)
 		)
 		(property "MAXIMUM_PACKAGE_HEIGHT" "7.39mm"
-			(at 99.06 53.34 0)
+			(at 102.87 53.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3897,7 +3839,7 @@
 			)
 		)
 		(property "MPN" "ESP32-S3-DEVKITC-1-N16R8V"
-			(at 99.06 53.34 0)
+			(at 102.87 53.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3909,7 +3851,7 @@
 			)
 		)
 		(property "PARTREV" "1.1"
-			(at 99.06 53.34 0)
+			(at 102.87 53.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3921,7 +3863,7 @@
 			)
 		)
 		(property "SOURCE_URL" "https://www.snapeda.com/parts/ESP32-S3-DEVKITC-1-N16R8V/Espressif+Systems/view-part/"
-			(at 99.06 53.34 0)
+			(at 102.87 53.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3933,7 +3875,7 @@
 			)
 		)
 		(property "STANDARD" "Manufacturer Recommendations"
-			(at 99.06 53.34 0)
+			(at 102.87 53.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4782,7 +4724,7 @@
 	)
 	(symbol
 		(lib_id "Device:R_US")
-		(at 129.54 24.13 0)
+		(at 133.35 24.13 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4792,7 +4734,7 @@
 		(dnp no)
 		(uuid "8b66a1c4-37d1-443a-8dcd-671a7ec48b3a")
 		(property "Reference" "R1"
-			(at 131.318 21.844 0)
+			(at 135.128 21.844 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4803,7 +4745,7 @@
 			)
 		)
 		(property "Value" "4.7k"
-			(at 130.81 24.13 0)
+			(at 134.62 24.13 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4814,7 +4756,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
-			(at 130.556 24.384 90)
+			(at 134.366 24.384 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4825,7 +4767,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 129.54 24.13 0)
+			(at 133.35 24.13 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4836,7 +4778,7 @@
 			)
 		)
 		(property "Description" "Resistor, US symbol"
-			(at 129.54 24.13 0)
+			(at 133.35 24.13 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5036,6 +4978,64 @@
 				)
 			)
 		)
+	)
+	(label "LCD_D3"
+		(at 80.01 81.28 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "c54559be-d899-4929-b6a2-7cbe76593a28")
+	)
+	(label "LCD_D4"
+		(at 125.73 55.88 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "56b6e12b-e972-43f8-8c18-2173947308a6")
+	)
+	(label "LCD_D7"
+		(at 125.73 58.42 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "4cae21f7-5b0c-4512-a9e8-41b350c77f9c")
+	)
+	(label "Buzzer"
+		(at 80.01 50.8 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "6d996bc4-4899-41ee-bf2c-5f42ba31b1c6")
+	)
+	(no_connect
+		(at 80.01 60.96)
+		(uuid "df0b4e95-1007-493f-81c3-e0b777cee37b")
+	)
+	(label "3V3"
+		(at 157.48 77.47 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "b62bd2c7-b20d-4fe7-92e3-dd6ce5cce6bb")
+	)
+	(no_connect
+		(at 157.48 90.17)
+		(uuid "66392d79-8989-4e3f-ad79-456eba78ac1a")
 	)
 	(sheet_instances
 		(path "/"
