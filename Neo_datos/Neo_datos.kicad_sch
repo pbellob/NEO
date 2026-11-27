@@ -2941,10 +2941,6 @@
 		(uuid "e18e74c6-85e8-4f23-a337-a37a7f918f13")
 	)
 	(no_connect
-		(at 157.48 95.25)
-		(uuid "0e027b71-ee56-4647-828b-a78aaa5c8f0b")
-	)
-	(no_connect
 		(at 125.73 40.64)
 		(uuid "17fd94b1-0816-4e92-b518-0a0bdc0e20cc")
 	)
@@ -2983,10 +2979,6 @@
 	(no_connect
 		(at 80.01 27.94)
 		(uuid "5d48b91e-5e61-473b-8afb-8c12a39e3fdb")
-	)
-	(no_connect
-		(at 157.48 82.55)
-		(uuid "7b64e315-ea17-463f-aa94-9a22e1bdf004")
 	)
 	(no_connect
 		(at 125.73 43.18)
@@ -3144,7 +3136,7 @@
 		)
 		(uuid "0f135c94-9c19-4e24-8419-21a2de80546b")
 	)
-	(label "LCD_D2"
+	(label "DS18"
 		(at 80.01 68.58 180)
 		(effects
 			(font
@@ -3224,7 +3216,7 @@
 		)
 		(uuid "2bfe4338-d257-49fc-8d2f-aeb94257e0fd")
 	)
-	(label "DS18"
+	(label "LCD_D3"
 		(at 125.73 48.26 0)
 		(effects
 			(font
@@ -3234,7 +3226,7 @@
 		)
 		(uuid "2eb95c7b-5c57-4fea-834c-dab94485d034")
 	)
-	(label "LCD_D0"
+	(label "LCD_D6"
 		(at 125.73 60.96 0)
 		(effects
 			(font
@@ -3253,16 +3245,6 @@
 			(justify left bottom)
 		)
 		(uuid "326fdcf7-16ab-4df2-873f-f471ddc4bdc8")
-	)
-	(label "SDA1"
-		(at 157.48 87.63 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "33195ff6-e7c2-4acc-868c-6951b1e7048a")
 	)
 	(label "DS18"
 		(at 149.86 54.61 180)
@@ -3294,7 +3276,7 @@
 		)
 		(uuid "458c7705-90cc-46ef-b63e-705c387262f3")
 	)
-	(label "SDA1"
+	(label "LCD_D1"
 		(at 80.01 35.56 180)
 		(effects
 			(font
@@ -3454,16 +3436,6 @@
 		)
 		(uuid "8d5fde45-e5a1-4e4b-9286-be8fa12f5f77")
 	)
-	(label "GND"
-		(at 157.48 85.09 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "94015996-d2e6-45c3-81ff-7203b16067ca")
-	)
 	(label "3V3"
 		(at 149.86 49.53 180)
 		(effects
@@ -3493,16 +3465,6 @@
 			(justify left bottom)
 		)
 		(uuid "9bf1fb5f-17bc-4b52-9bef-e04113a4a4e2")
-	)
-	(label "SCL1"
-		(at 157.48 80.01 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "9c95f6d1-c27b-45a7-b5bf-6b857af67221")
 	)
 	(label "LCD_CS"
 		(at 80.01 40.64 180)
@@ -3594,7 +3556,7 @@
 		)
 		(uuid "ad77329b-affe-4651-ba8a-6bf0789c13b7")
 	)
-	(label "LCD_D1"
+	(label "LCD_D0"
 		(at 80.01 38.1 180)
 		(effects
 			(font
@@ -3613,16 +3575,6 @@
 			(justify right bottom)
 		)
 		(uuid "b79d7532-a7fe-44cf-90e0-8c99cb614cf4")
-	)
-	(label "SCL1"
-		(at 80.01 45.72 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "bac68894-44a4-483a-a0da-0285f51b190d")
 	)
 	(label "PWM_VEN"
 		(at 80.01 73.66 180)
@@ -3674,7 +3626,7 @@
 		)
 		(uuid "e0cd3d3d-9509-47b4-89ec-d82fd8fa06f5")
 	)
-	(label "LCD_D5"
+	(label "SDA1"
 		(at 80.01 71.12 180)
 		(effects
 			(font
@@ -3704,17 +3656,7 @@
 		)
 		(uuid "e8c051e6-b101-4e77-824b-baa6642ed777")
 	)
-	(label "3V3"
-		(at 157.48 92.71 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "f4b8523f-1024-4df4-b2f4-47ad6e757001")
-	)
-	(label "LCD_D6"
+	(label "LCD_D7"
 		(at 125.73 63.5 0)
 		(effects
 			(font
@@ -4061,7 +4003,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Module:Arduino_UNO_R3"
+		(property "Footprint" "neo_lib:Arduino_UNO_R3_SMD"
 			(at 43.18 55.88 0)
 			(hide yes)
 			(show_name no)
@@ -4882,7 +4824,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Connector:Conn_01x08_Pin")
+		(lib_id "Connector:Conn_01x04_Pin")
 		(at 152.4 85.09 0)
 		(unit 1)
 		(body_style 1)
@@ -4913,7 +4855,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x08_P2.54mm_Horizontal"
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Horizontal"
 			(at 152.4 85.09 0)
 			(hide yes)
 			(show_name no)
@@ -4935,7 +4877,7 @@
 				)
 			)
 		)
-		(property "Description" "Generic connector, single row, 01x08, script generated"
+		(property "Description" "Generic connector, single row, 01x04, script generated"
 			(at 152.4 85.09 0)
 			(hide yes)
 			(show_name no)
@@ -4946,9 +4888,6 @@
 				)
 			)
 		)
-		(pin "6"
-			(uuid "565408f1-840d-4672-a217-345690b82777")
-		)
 		(pin "1"
 			(uuid "06b6f2cc-c0fb-49d2-acad-1d0693f62954")
 		)
@@ -4958,17 +4897,8 @@
 		(pin "4"
 			(uuid "e45bf63b-fb26-407b-b9bf-ad232b418fd8")
 		)
-		(pin "5"
-			(uuid "ed3a5805-f941-4075-855b-50181adc5b8f")
-		)
-		(pin "8"
-			(uuid "42a43ad6-6731-402a-b695-0daaa25fb39d")
-		)
 		(pin "3"
 			(uuid "0f010696-d503-44ef-aa4a-fceb5fc1aff7")
-		)
-		(pin "7"
-			(uuid "2c3cdf35-556a-4e44-a338-8c6c333161d1")
 		)
 		(instances
 			(project "Neo_datos"
@@ -4979,7 +4909,7 @@
 			)
 		)
 	)
-	(label "LCD_D3"
+	(label "LCD_D2"
 		(at 80.01 81.28 180)
 		(effects
 			(font
@@ -4999,7 +4929,7 @@
 		)
 		(uuid "56b6e12b-e972-43f8-8c18-2173947308a6")
 	)
-	(label "LCD_D7"
+	(label "LCD_D5"
 		(at 125.73 58.42 0)
 		(effects
 			(font
@@ -5019,23 +4949,59 @@
 		)
 		(uuid "6d996bc4-4899-41ee-bf2c-5f42ba31b1c6")
 	)
-	(no_connect
-		(at 80.01 60.96)
-		(uuid "df0b4e95-1007-493f-81c3-e0b777cee37b")
-	)
 	(label "3V3"
-		(at 157.48 77.47 0)
+		(at 157.48 82.55 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left bottom)
 		)
-		(uuid "b62bd2c7-b20d-4fe7-92e3-dd6ce5cce6bb")
+		(uuid "4fdfec30-399d-4589-a464-c932b1dc2f54")
+	)
+	(label "GND"
+		(at 157.48 85.09 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "a55007c4-f073-4f40-8858-feb8451d45ba")
+	)
+	(label "SCL1"
+		(at 157.48 87.63 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "1bd8fa77-2eff-4b5f-a873-534a09bcfa0c")
+	)
+	(label "SDA1"
+		(at 157.48 90.17 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "088f19d7-457a-46fa-b8e2-0ef9b0ccab39")
+	)
+	(label "SCL1"
+		(at 80.01 60.96 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "9cda61b6-06a2-4f6b-b6d4-72499aad2269")
 	)
 	(no_connect
-		(at 157.48 90.17)
-		(uuid "66392d79-8989-4e3f-ad79-456eba78ac1a")
+		(at 80.01 45.72)
+		(uuid "fcd129c8-ebc2-4fe6-ab29-4005cdf35874")
 	)
 	(sheet_instances
 		(path "/"
