@@ -3204,7 +3204,7 @@
 		)
 		(uuid "ff322eec-76a0-4c7e-96f6-49c5646b57f3")
 	)
-	(label "PWM_VEN"
+	(label "PWM_RES"
 		(at 27.94 43.18 0)
 		(effects
 			(font
@@ -3384,7 +3384,7 @@
 		)
 		(uuid "75f920a7-501f-49eb-ab23-486f3f0dd2d0")
 	)
-	(label "Buzzer"
+	(label "+5V"
 		(at 27.94 38.1 0)
 		(effects
 			(font
@@ -3404,7 +3404,7 @@
 		)
 		(uuid "8a4aca9d-a169-4bd7-a770-2557da3e43f3")
 	)
-	(label "HUM"
+	(label "PWM_VEN"
 		(at 27.94 48.26 0)
 		(effects
 			(font
@@ -3414,7 +3414,7 @@
 		)
 		(uuid "990c4f29-62ad-427a-a1c3-f87a732cbd88")
 	)
-	(label "PWM_RES"
+	(label "GND"
 		(at 27.94 55.88 0)
 		(effects
 			(font
@@ -3464,7 +3464,7 @@
 		)
 		(uuid "bfd9cfc3-3dc0-4738-a0da-35fa9eefcf30")
 	)
-	(label "GND"
+	(label "HUM"
 		(at 27.94 45.72 0)
 		(effects
 			(font
@@ -3484,7 +3484,7 @@
 		)
 		(uuid "e14cb0d8-04c7-4781-a7e3-51a8ec86a160")
 	)
-	(label "GND"
+	(label "Buzzer"
 		(at 27.94 50.8 0)
 		(effects
 			(font
@@ -3524,7 +3524,7 @@
 		)
 		(uuid "f71828cc-b960-4234-adbb-2fd87b6942af")
 	)
-	(label "+5V"
+	(label "GND"
 		(at 27.94 40.64 0)
 		(effects
 			(font
