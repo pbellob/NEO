@@ -8,3 +8,4 @@ placa_ideal/
 *-backups/
 *.kicad_prl
 fp-info-cache
+_restore_backup_*/
