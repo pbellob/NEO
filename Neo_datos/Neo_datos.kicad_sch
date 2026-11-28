@@ -2957,10 +2957,6 @@
 		(uuid "044ffb4a-29cb-47be-b225-353f928a5ac8")
 	)
 	(no_connect
-		(at 125.73 40.64)
-		(uuid "17fd94b1-0816-4e92-b518-0a0bdc0e20cc")
-	)
-	(no_connect
 		(at 55.88 73.66)
 		(uuid "1b10796d-ec17-4051-8b4f-c5c07ec8a9d4")
 	)
@@ -3055,6 +3051,10 @@
 	(no_connect
 		(at 125.73 43.18)
 		(uuid "9f7976f0-4c1d-429a-b42a-8b796df98c30")
+	)
+	(no_connect
+		(at 125.73 48.26)
+		(uuid "ab76a91b-33cc-420d-986d-41d5387c1a28")
 	)
 	(no_connect
 		(at 125.73 35.56)
@@ -3358,16 +3358,6 @@
 		)
 		(uuid "2bfe4338-d257-49fc-8d2f-aeb94257e0fd")
 	)
-	(label "LCD_D3"
-		(at 125.73 48.26 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "2eb95c7b-5c57-4fea-834c-dab94485d034")
-	)
 	(label "LCD_D6"
 		(at 125.73 60.96 0)
 		(effects
@@ -3608,6 +3598,16 @@
 		)
 		(uuid "88defb03-60f9-40c9-a7de-2320c9bf786f")
 	)
+	(label "LCD_D2"
+		(at 125.73 40.64 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "8f223b31-b428-4722-ba66-e0135d0e522a")
+	)
 	(label "MQ_ADC"
 		(at 80.01 68.58 180)
 		(effects
@@ -3788,16 +3788,6 @@
 		)
 		(uuid "b79d7532-a7fe-44cf-90e0-8c99cb614cf4")
 	)
-	(label "LCD_D2"
-		(at 80.01 81.28 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "c54559be-d899-4929-b6a2-7cbe76593a28")
-	)
 	(label "PWM_VEN"
 		(at 80.01 73.66 180)
 		(effects
@@ -3887,6 +3877,16 @@
 			(justify left bottom)
 		)
 		(uuid "f44ce5aa-03a9-481a-8617-e166eca16aa0")
+	)
+	(label "LCD_D3"
+		(at 80.01 81.28 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "f718dcab-7b30-464d-acb0-8621051b48b2")
 	)
 	(label "LCD_D7"
 		(at 125.73 63.5 0)
