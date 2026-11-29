@@ -2819,12 +2819,6 @@
 		(uuid "27598196-d64d-4206-8643-50078cf4b75e")
 	)
 	(junction
-		(at 264.16 31.75)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "3495678f-a390-48fe-86eb-dd10dde4e02b")
-	)
-	(junction
 		(at 127 80.01)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2854,6 +2848,12 @@
 		(color 0 0 0 0)
 		(uuid "ca05c6c2-48d5-405b-910a-6d73f5129403")
 	)
+	(junction
+		(at 264.16 31.75)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "e2262b44-3bb9-4eb7-9be6-5267a3262087")
+	)
 	(wire
 		(pts
 			(xy 234.95 35.56) (xy 245.11 35.56)
@@ -2873,16 +2873,6 @@
 			(type default)
 		)
 		(uuid "1dba0904-6a5b-4757-8f8c-9fa57de46417")
-	)
-	(wire
-		(pts
-			(xy 264.16 31.75) (xy 261.62 31.75)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1dd14af1-167e-4684-aa49-e3ba3ced29b2")
 	)
 	(wire
 		(pts
@@ -3046,6 +3036,16 @@
 	)
 	(wire
 		(pts
+			(xy 254 31.75) (xy 247.65 31.75)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "94e50d02-a4c0-4d38-a9e2-badaacce5ac9")
+	)
+	(wire
+		(pts
 			(xy 85.09 20.32) (xy 85.09 25.4)
 		)
 		(stroke
@@ -3103,16 +3103,6 @@
 			(type default)
 		)
 		(uuid "c254929e-2ad9-4b12-90f7-d4247ea2560a")
-	)
-	(wire
-		(pts
-			(xy 247.65 31.75) (xy 251.46 31.75)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "cd157cf6-f692-497c-bc90-b43624fb9cb5")
 	)
 	(wire
 		(pts
@@ -3263,16 +3253,6 @@
 			(justify left bottom)
 		)
 		(uuid "277fb5da-5d7c-4a77-87f6-6f646b311366")
-	)
-	(label "GND"
-		(at 228.6 53.34 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "36708c8b-beb1-403d-837e-dfd7be1be5c2")
 	)
 	(label "HUM"
 		(at 118.11 80.01 180)
@@ -3445,7 +3425,7 @@
 		(uuid "ba4ea85f-8734-4642-a00a-7422d4faf46d")
 	)
 	(label "VBAT_12V"
-		(at 228.6 50.8 0)
+		(at 228.6 53.34 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3473,6 +3453,26 @@
 			(justify left bottom)
 		)
 		(uuid "c0731cef-2ed9-4eba-9b04-6428b58bc7d5")
+	)
+	(label "GND"
+		(at 228.6 50.8 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "c828c371-e36a-4b89-b766-d7450494e443")
+	)
+	(label "+5V"
+		(at 228.6 55.88 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "c8e21c3c-db24-4496-a7ac-9e063ad604b8")
 	)
 	(label "GND"
 		(at 123.19 46.99 270)
@@ -3503,16 +3503,6 @@
 			(justify right bottom)
 		)
 		(uuid "e6bc676e-b458-4a38-8a0c-0ac144cb1660")
-	)
-	(label "+5V"
-		(at 228.6 55.88 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "ee291908-0cb8-4c73-885f-3a01c1c2d7ab")
 	)
 	(label "GND"
 		(at 132.08 44.45 270)
@@ -3658,7 +3648,7 @@
 				)
 			)
 		)
-		(property "Value" "MP1584"
+		(property "Value" "LM2596"
 			(at 224.155 48.26 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3841,7 +3831,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_THT:C_Radial_D10.0mm_H12.5mm_P5.00mm"
 			(at 256.2352 57.15 0)
 			(hide yes)
 			(show_name no)
@@ -3923,7 +3913,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
 			(at 187.198 49.53 90)
 			(hide yes)
 			(show_name no)
@@ -4003,7 +3993,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Connector_JST:JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical"
 			(at 223.52 31.75 0)
 			(hide yes)
 			(show_name no)
@@ -4083,7 +4073,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
 			(at 121.92 81.788 90)
 			(hide yes)
 			(show_name no)
@@ -4162,7 +4152,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Connector_JST:JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical"
 			(at 130.81 72.39 0)
 			(hide yes)
 			(show_name no)
@@ -4212,7 +4202,7 @@
 	)
 	(symbol
 		(lib_id "Switch:SW_SPST")
-		(at 256.54 31.75 0)
+		(at 259.08 31.75 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4223,7 +4213,7 @@
 		(fields_autoplaced yes)
 		(uuid "36f50d15-4dc5-4034-919b-e3a2972fb01f")
 		(property "Reference" "SW2"
-			(at 256.54 25.4 0)
+			(at 259.08 26.67 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4233,7 +4223,7 @@
 			)
 		)
 		(property "Value" "SW_SPST"
-			(at 256.54 27.94 0)
+			(at 259.08 29.21 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4242,8 +4232,8 @@
 				)
 			)
 		)
-		(property "Footprint" ""
-			(at 256.54 31.75 0)
+		(property "Footprint" "TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-3-2-5.08_1x02_P5.08mm_Horizontal"
+			(at 259.08 31.75 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4254,7 +4244,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 256.54 31.75 0)
+			(at 259.08 31.75 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4265,7 +4255,7 @@
 			)
 		)
 		(property "Description" "Single Pole Single Throw (SPST) switch"
-			(at 256.54 31.75 0)
+			(at 259.08 31.75 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4285,84 +4275,6 @@
 			(project "Neo_potencia"
 				(path "/a1be69df-7bf9-415a-9c24-72aa3148cabe"
 					(reference "SW2")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:PWR_FLAG")
-		(at 48.26 15.24 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "37f8db49-435f-4308-a3ba-9648ded760ee")
-		(property "Reference" "#FLG03"
-			(at 48.26 13.335 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "PWR_FLAG"
-			(at 48.26 10.16 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 48.26 15.24 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 48.26 15.24 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Special symbol for telling ERC where power comes from"
-			(at 48.26 15.24 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "fc37e962-016f-486d-bb34-5d565acff06c")
-		)
-		(instances
-			(project "Neo_potencia"
-				(path "/a1be69df-7bf9-415a-9c24-72aa3148cabe"
-					(reference "#FLG03")
 					(unit 1)
 				)
 			)
@@ -4400,7 +4312,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Fuse:Fuseholder_Cylinder-5x20mm_Schurter_0031_8201_Horizontal_Open"
 			(at 243.84 33.528 90)
 			(hide yes)
 			(show_name no)
@@ -4479,7 +4391,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_THT:C_Radial_D10.0mm_H12.5mm_P5.00mm"
 			(at 245.11 36.5252 0)
 			(hide yes)
 			(show_name no)
@@ -4646,7 +4558,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Connector_JST:JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical"
 			(at 81.28 66.04 0)
 			(hide yes)
 			(show_name no)
@@ -4826,7 +4738,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm"
 			(at 194.0052 50.8 0)
 			(hide yes)
 			(show_name no)
@@ -4990,7 +4902,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
 			(at 128.778 83.82 90)
 			(hide yes)
 			(show_name no)
@@ -5071,7 +4983,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
+		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
 			(at 72.39 41.148 90)
 			(hide yes)
 			(show_name no)
@@ -5151,7 +5063,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
 			(at 72.39 80.518 90)
 			(hide yes)
 			(show_name no)
@@ -5233,7 +5145,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
 			(at 124.968 43.18 90)
 			(hide yes)
 			(show_name no)
@@ -5422,7 +5334,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Connector_JST:JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical"
 			(at 127 31.75 0)
 			(hide yes)
 			(show_name no)
@@ -5504,7 +5416,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
 			(at 187.198 34.29 90)
 			(hide yes)
 			(show_name no)
@@ -5584,7 +5496,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
 			(at 118.11 41.148 90)
 			(hide yes)
 			(show_name no)
@@ -5832,7 +5744,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
 			(at 79.248 82.55 90)
 			(hide yes)
 			(show_name no)
