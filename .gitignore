@@ -9,3 +9,4 @@ placa_ideal/
 *.kicad_prl
 fp-info-cache
 _restore_backup_*/
+*.pdf
